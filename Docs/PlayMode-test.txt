@@ -1,0 +1,81 @@
+start
+Build: Assets/Skybound/Generated/Scenes/GameScene.unity, Assets/Skybound/Generated/Scenes/ClearScene.unity, Assets/Scenes/SampleScene.unity
+Prefab Assets\Skybound\Generated\Clouds\BounceCloud.prefab
+Prefab Assets\Skybound\Generated\Clouds\IceCloud.prefab
+Prefab Assets\Skybound\Generated\Clouds\MovingCloud.prefab
+Prefab Assets\Skybound\Generated\Clouds\NormalCloud.prefab
+Prefab Assets\Skybound\Generated\Clouds\ThunderCloud.prefab
+Prefab Assets\Skybound\Generated\Clouds\VanishingCloud.prefab
+Prefab Assets\Skybound\Generated\Prefabs\Cloud.prefab
+Prefab Assets\Skybound\Generated\Prefabs\GoalFlag.prefab
+Prefab Assets\Skybound\Generated\Prefabs\Player.prefab
+Jump 0.43 auto False
+Scene Assets/Scenes/SampleScene.unity
+Scene Assets/Settings/Scenes/URP2DSceneTemplate.unity
+Scene Assets/Skybound/Generated/Scenes/ClearScene.unity
+Clear 1.5 auto True
+Image Shade solid (0.00, 0.00) y 0
+Image Title clear_title (1200.00, 280.00) y 144
+Image Cat cat_idle (240.00, 192.00) y -116
+Image Replay replay (800.00, 100.00) y -305
+Scene Assets/Skybound/Generated/Scenes/GameScene.unity
+Jump 0.43 auto False
+text SKYBOUND font LegacyRuntime
+Checked 230 components
+Walk 9fps loop True frames cat_walk1 cat_walk2 cat_walk3 cat_walk2
+count 16 gravity 3 sign checkpoint
+player Dynamic mass 1 animator Cat idle True
+physics (0.00, -9.81) step 0.01999999 camera target Player
+01  Start Static box True
+02  Normal Static box True
+03  Normal Static box True
+04  Moving Kinematic box True
+05  Normal Static box True
+06  Vanishing Static box True
+07  Normal Static box True
+08  Ice Static box True
+09  Checkpoint Static box True
+10  Moving Kinematic box True
+11  Normal Static box True
+12  Bounce Static box True
+13  Normal Static box True
+14  Normal Static box True
+15  Thunder Static box True
+16  Finish Static box True
+jump with second press 2.510156 landed (0.00, 0.42)
+gold alpha 0.3988082
+hidden after drop 1.615685 enabled False False
+overlap enabled False
+restored True True
+moving drift 0 y 6.22842
+bounce 5.560104 ratio 2.215043 particles 24
+ice vx 3.200001 dx 0.7119997 friction 0
+initial fall (0.00, 0.42)
+trigger True circle True freeze True
+02  Normal (2.76, 2.27) target (2.80, 2.28) camera (0.00, 4.27, -10.00)
+03  Normal (0.12, 4.22) target (0.00, 4.23) camera (0.00, 6.22, -10.00)
+04  Moving (-3.24, 6.22) target (-3.11, 6.23) camera (0.00, 8.22, -10.00)
+05  Normal (0.05, 8.22) target (0.10, 8.23) camera (0.00, 10.22, -10.00)
+06  Vanishing (3.05, 10.27) target (3.10, 10.28) camera (0.00, 12.27, -10.00)
+07  Normal (0.17, 12.38) target (0.10, 12.38) camera (0.00, 14.38, -10.00)
+08  Ice (-2.83, 14.47) target (-2.95, 14.48) camera (0.00, 16.47, -10.00)
+09  Checkpoint (-0.04, 16.58) target (0.00, 16.58) camera (0.00, 18.58, -10.00)
+sign saved
+checkpoint fall (0.00, 16.58) cam (0.00, 18.58, -10.00)
+10  Moving (3.46, 18.68) target (3.41, 18.68) camera (0.00, 20.68, -10.00)
+11  Normal (0.05, 20.82) target (0.00, 20.83) camera (0.00, 22.82, -10.00)
+12  Bounce (-3.07, 22.97) target (-3.10, 22.98) camera (0.00, 24.97, -10.00)
+13  Normal (-0.07, 27.82) target (0.00, 27.83) camera (0.00, 29.82, -10.00)
+14  Normal (3.17, 30.02) target (3.20, 30.03) camera (0.00, 32.02, -10.00)
+15  Thunder (0.05, 32.22) target (0.00, 32.23) camera (0.00, 34.22, -10.00)
+checkpoint shock (0.00, 16.58) cam (0.00, 18.58, -10.00)
+10  Moving (2.98, 18.68) target (2.90, 18.68) camera (0.00, 20.68, -10.00)
+11  Normal (0.05, 20.82) target (0.00, 20.83) camera (0.00, 22.82, -10.00)
+12  Bounce (-3.07, 22.97) target (-3.10, 22.98) camera (0.00, 24.97, -10.00)
+13  Normal (-0.07, 27.82) target (0.00, 27.83) camera (0.00, 29.82, -10.00)
+14  Normal (3.17, 30.02) target (3.20, 30.03) camera (0.00, 32.02, -10.00)
+15  Thunder (0.05, 32.22) target (0.00, 32.23) camera (0.00, 34.22, -10.00)
+walk True flips True True scene ClearScene seconds incl retry 25.13659
+jump playback True bounce True clear playback True samples 9216
+after click GameScene sign checkpoint position (0.00, 0.42, 0.00)
+stop 41.64578
